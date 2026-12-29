@@ -144,4 +144,6 @@ pnpm test:e2e
 
 ## License
 
-MIT
+[MIT License](LICENSE)
+
+The MIT license covers original project source code. Third-party dependencies, books, cover images, audio, voice content, model outputs and API-sourced data remain subject to their own licenses, permissions and terms.
